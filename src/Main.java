@@ -42,7 +42,7 @@ public class Main {
     public static ArrayList<Questao> criarQuestoes() {
         ArrayList<Questao> questoes = new ArrayList<>();
 
-        // Nível fácil
+        
         // Questão 1
         questoes.add(criarQuestao(
                 "O que significa a sigla CPU?",
@@ -99,7 +99,7 @@ public class Main {
         ));
 
 
-        // Nível intermediário
+       
         // Questão 6
         questoes.add(criarQuestao(
                 "Qual é a principal função de um firewall?",
@@ -156,7 +156,7 @@ public class Main {
         ));
 
 
-        // Nível difícil
+       
         // Questão 11
         questoes.add(criarQuestao(
                 "Qual é a principal função do DNS?",
