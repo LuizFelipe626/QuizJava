@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
-// Classe baseada no modelo disponibilizado pelo professor Brenno Pimenta.
-// https://github.com/brennopimenta/universidadeESN2_QUIZ
+
 public class Questao {
     String pergunta = "";
     String opcaoA = "";
@@ -11,7 +10,7 @@ public class Questao {
     String opcaoE = "";
     String correta = "";
 
-    // Um único Scanner compartilhado por todas as questões.
+
     private static final Scanner ler = new Scanner(System.in);
 
     public boolean isCorreta(String resposta) {
